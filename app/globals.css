@@ -1,0 +1,71 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-heading: var(--font-fraunces), Georgia, serif;
+  --font-serif: var(--font-fraunces), Georgia, serif;
+  --font-sans: var(--font-plus-jakarta), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-ibm-plex-mono), ui-monospace, SFMono-Regular, monospace;
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.5);
+  --radius-md: calc(var(--radius) * 0.75);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.5);
+  --radius-2xl: calc(var(--radius) * 2);
+  --radius-3xl: calc(var(--radius) * 2.5);
+}
+
+:root {
+  --background: #F5F2EC;
+  --foreground: #141311;
+  --card: #FDFCFA;
+  --card-foreground: #141311;
+  --popover: #FDFCFA;
+  --popover-foreground: #141311;
+  --primary: #161513;
+  --primary-foreground: #F5F2EC;
+  --secondary: #EAE5DC;
+  --secondary-foreground: #141311;
+  --muted: #ECE8DF;
+  --muted-foreground: #5E5951;
+  --accent: #9A6B3F;
+  --accent-foreground: #FDFCFA;
+  --destructive: #A6261B;
+  --border: #DDD6C9;
+  --input: #D2C9BA;
+  --ring: #9A6B3F;
+  --radius: 0.375rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+    @apply font-sans antialiased bg-background text-foreground;
+  }
+  body {
+    @apply bg-background text-foreground selection:bg-[#9A6B3F]/20 selection:text-[#141311];
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Halstead Group",
+  "description": "An independent industrial and infrastructure holding company showcasing its 28-year journey, operating subsidiaries, long-horizon vision, and integrated Content Studio CMS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
